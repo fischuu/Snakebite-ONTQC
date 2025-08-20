@@ -1,0 +1,4 @@
+# Paths to used docker containers, the defaults should be correct for most of the users and should
+# only need adjustments in expert usage situations.
+---
+toulliqc: "docker://genomicpariscentre/toulligqc:latest"

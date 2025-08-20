@@ -1,0 +1,5 @@
+# Paths and parameters relative to references
+---
+run_folder: "/scratch/project_2010176/ONT/20250611_1508_P2S-01244-A_PBA94203_4d8af191"
+summary_filename: "basecalling/sequencing_summary.txt"
+telemetry_filename: "basecalling/sequencing_telemetry.js"
